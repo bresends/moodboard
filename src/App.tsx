@@ -105,7 +105,20 @@ export function App() {
         {selected && (
           <article>
             <div className="detail-image">
-              <img src={assetUrl(selected.image)} alt={selected.alt} />
+              {selected.video ? (
+                <video
+                  src={assetUrl(selected.video)}
+                  poster={assetUrl(selected.image)}
+                  aria-label={selected.alt}
+                  controls
+                  playsInline
+                  preload="metadata"
+                >
+                  <a href={assetUrl(selected.video)}>Abrir vídeo em MP4</a>
+                </video>
+              ) : (
+                <img src={assetUrl(selected.image)} alt={selected.alt} />
+              )}
             </div>
             <div className="detail-copy">
               <button className="close" type="button" aria-label="Fechar" onClick={() => setSelected(null)}>×</button>

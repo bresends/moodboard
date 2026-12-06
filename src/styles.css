@@ -239,10 +239,16 @@ main { padding: 24px 23px 48px; }
   background: #fff;
 }
 
-.detail-image img {
+.detail-image img,
+.detail-image video {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.detail-image video {
+  max-height: calc(100vh - 38px);
+  object-fit: contain;
 }
 
 .detail-copy {
@@ -425,6 +431,10 @@ main { padding: 24px 23px 48px; }
     max-height: 58vh;
     border-right: 0;
     border-bottom: 1px solid var(--line);
+  }
+
+  .detail-image video {
+    max-height: 58vh;
   }
 }
 

@@ -17,6 +17,7 @@ export interface Reference {
   tags: string[]
   searchTerms: string[]
   image: string
+  video?: string
   alt: string
   referenceStyle: boolean
   sourceUrl?: string
@@ -652,5 +653,28 @@ export const references: Reference[] = [
         'Keep cards soft at 24px and actions slightly rounder at 28px.',
       ],
     },
+  },
+  {
+    id: 18,
+    title: 'Table Multi Select Snackbar',
+    note: 'bulk table actions × Omer Erdogan',
+    category: 'Data-As-Texture',
+    styles: ['dashboard UI', 'interaction design', 'product motion'],
+    tags: [
+      'checkbox row selection',
+      'floating bulk action bar',
+      'live selection count',
+      'add to folder and remove actions',
+    ],
+    searchTerms: [
+      'data table bulk action bar UI',
+      'multi select table snackbar interaction',
+      'dashboard row selection animation',
+    ],
+    image: 'images/table-multi-select-snackbar.jpg',
+    video: 'videos/table-multi-select-snackbar.mp4',
+    alt: 'Tabela de produtos com três linhas selecionadas e uma barra flutuante com ações em lote.',
+    referenceStyle: true,
+    sourceUrl: 'https://dribbble.com/shots/23737971-Table-Multi-Select-Snackbar',
   },
 ]
