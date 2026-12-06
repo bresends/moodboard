@@ -698,4 +698,26 @@ export const references: Reference[] = [
     alt: 'Três telas de um app de envios com acompanhamento de pedidos, cálculo de frete e mapa de pontos de postagem.',
     referenceStyle: true,
   },
+  {
+    id: 20,
+    title: 'Glide3.0 - Flight Booking App',
+    note: 'flight comparison × Yuliia Kudla',
+    category: 'Vast Quiet Cinematic',
+    styles: ['editorial product design', 'high-contrast UI', 'mobile travel'],
+    tags: [
+      'monochrome photography',
+      'acid-lime accents',
+      'oversized sans-serif typography',
+      'flight recommendations and comparison',
+    ],
+    searchTerms: [
+      'flight comparison mobile app UX',
+      'acid lime travel app design',
+      'AI flight booking app case study',
+    ],
+    image: 'images/glide30-flight-booking.png',
+    alt: 'Capa do estudo Glide3.0 com fotografia em preto e branco, tipografia branca em grande escala e um celular com tela verde-limão.',
+    referenceStyle: true,
+    sourceUrl: 'https://www.behance.net/gallery/258799349/Glide30-Flight-Booking-App',
+  },
 ]
