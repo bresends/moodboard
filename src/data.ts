@@ -677,4 +677,25 @@ export const references: Reference[] = [
     referenceStyle: true,
     sourceUrl: 'https://dribbble.com/shots/23737971-Table-Multi-Select-Snackbar',
   },
+  {
+    id: 19,
+    title: 'Shipping App',
+    note: 'pastel logistics × parcel tracking',
+    category: 'Soft Interface Glow',
+    styles: ['soft UI', 'mobile logistics', 'playful minimalism'],
+    tags: [
+      'lavender and periwinkle surfaces',
+      'isometric parcel illustrations',
+      'rounded bottom sheets',
+      'map with illustrated drop-off pins',
+    ],
+    searchTerms: [
+      'pastel parcel tracking app UI',
+      'shipping cost calculator mobile UI',
+      'parcel drop off map bottom sheet design',
+    ],
+    image: 'images/shipping-app.png',
+    alt: 'Três telas de um app de envios com acompanhamento de pedidos, cálculo de frete e mapa de pontos de postagem.',
+    referenceStyle: true,
+  },
 ]
