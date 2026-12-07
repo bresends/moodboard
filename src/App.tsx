@@ -200,7 +200,7 @@ export function App() {
                 </div>
               </section>
               <dl>
-                <div><dt>Reference</dt><dd>{String(selected.id).padStart(2, '0')} / {references.length}</dd></div>
+                <div><dt>Reference</dt><dd>{String(references.indexOf(selected) + 1).padStart(2, '0')} / {references.length}</dd></div>
                 <div><dt>Collection</dt><dd>Reference styles</dd></div>
               </dl>
             </div>
